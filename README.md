@@ -85,7 +85,7 @@ Descriptions are based on the linked project documentation; card push dates refr
 <details>
 <summary>View source data and recent repositories</summary>
 
-Public GitHub snapshot · **2026-12-02 (UTC)**
+Public GitHub snapshot · **2026-12-03 (UTC)**
 
 **59 public repositories** · **27 followers** · **57 following**
 
